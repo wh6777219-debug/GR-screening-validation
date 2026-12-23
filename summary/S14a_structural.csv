@@ -1,0 +1,29 @@
+window,metric,candidate_R1,candidate_R2,candidate_R3,FF_R1,FF_R2,FF_R3
+Full,All-atom RMSD of the complex (Å),2.67,2.70,2.73,2.53,2.51,2.55
+Full,Protein Cα RMSD (Å),1.90,1.90,1.93,1.78,1.71,1.84
+Full,Ligand heavy-atom RMSD (Å),3.02,2.34,3.72,0.61,0.64,0.83
+Full,Protein Rg (Å),18.61,18.54,18.65,18.59,18.49,18.59
+Full,Complex SASA (Å²),13506,13389,13573,13375,13161,13164
+Full,Direct H-bonds per frame,0.4803,0.5365,0.6787,0.8832,0.9561,0.4340
+Full,Frames with a direct H-bond (%),45.77,42.50,67.22,67.05,71.24,37.76
+Full,Contacting protein heavy atoms per frame,36.34,34.64,31.80,45.25,44.95,42.39
+Full,Gln570 contact occupancy (%),87.15,81.32,17.68,75.40,74.17,47.58
+Full,Arg611 contact occupancy (%),24.06,1.91,0.10,87.36,69.29,82.03
+Full,Thr739 contact occupancy (%),69.22,51.39,80.51,95.12,98.21,90.29
+Full,Asn564 H-bond occupancy (%),42.27,39.21,0.00,48.23,53.82,18.54
+Full,Tyr735 H-bond occupancy (%),0.00,0.50,65.98,0.00,0.01,0.02
+Full,Mean Cα RMSF (Å),0.94,0.98,0.93,0.85,0.89,0.86
+Final,All-atom RMSD of the complex (Å),2.75,2.83,2.85,2.75,2.66,2.74
+Final,Protein Cα RMSD (Å),1.96,2.03,2.04,2.08,1.82,2.00
+Final,Ligand heavy-atom RMSD (Å),3.55,2.38,4.27,0.66,0.69,0.77
+Final,Protein Rg (Å),18.60,18.55,18.67,18.56,18.40,18.52
+Final,Complex SASA (Å²),13641,13254,13554,13349,12857,12995
+Final,Direct H-bonds per frame,0.9220,1.1605,0.8715,0.6855,0.6415,0.4570
+Final,Frames with a direct H-bond (%),88.70,90.25,86.75,59.50,57.05,41.30
+Final,Contacting protein heavy atoms per frame,38.20,37.72,32.35,42.53,42.14,42.22
+Final,Gln570 contact occupancy (%),79.05,88.15,0.70,43.40,24.00,35.00
+Final,Arg611 contact occupancy (%),0.00,9.30,0.00,74.30,33.65,95.40
+Final,Thr739 contact occupancy (%),84.10,89.45,86.65,94.90,99.80,88.70
+Final,Asn564 H-bond occupancy (%),88.30,85.85,0.00,48.90,51.80,23.20
+Final,Tyr735 H-bond occupancy (%),0.00,0.00,85.40,0.00,0.00,0.00
+Final,Mean Cα RMSF (Å),0.79,0.71,0.82,0.78,0.65,0.81

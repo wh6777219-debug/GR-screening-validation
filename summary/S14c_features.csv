@@ -1,0 +1,42 @@
+ligand,feature,R1,R2,R3
+Candidate,Aromatic ring of indane,99.05,98.60,99.70
+Candidate,Aromatic ring of the 3-methylbenzoyl group,100.00,99.90,96.65
+Candidate,C1,62.20,57.75,52.10
+Candidate,C2,89.70,62.35,15.45
+Candidate,C11,0.00,0.00,0.10
+Candidate,C12,1.75,16.20,24.60
+Candidate,C20,74.30,72.55,91.00
+Candidate,C23,9.70,17.45,58.55
+Candidate,C26,65.90,1.95,51.50
+Candidate,C27,35.15,15.30,77.10
+Candidate,C28,93.95,70.05,92.80
+FF,C1,95.35,94.90,95.40
+FF,C2,0.85,0.75,2.85
+FF,C3,19.90,30.80,21.40
+FF,C4,0.00,0.00,0.00
+FF,C5,0.00,0.00,0.00
+FF,C6,0.05,0.25,0.30
+FF,C8,60.05,56.75,33.60
+FF,C9,85.45,73.95,61.60
+FF,C11,52.35,36.85,63.90
+FF,C12,0.30,0.40,2.45
+FF,C13,0.00,0.00,0.00
+FF,C14,52.15,42.40,19.60
+FF,C17,17.55,28.50,24.50
+FF,C18,0.00,0.00,0.00
+FF,C19,3.20,0.50,0.25
+FF,C23,89.35,91.70,87.25
+FF,C24,79.70,78.35,82.80
+Candidate,Indane aromatic ring–Tyr735,97.35,0.00,0.00
+Candidate,Indane aromatic ring–Leu563,1.80,85.70,87.30
+Candidate,Indane aromatic ring–Gln642,0.35,83.35,93.35
+Candidate,3-Methylbenzoyl aromatic ring–Phe623,98.80,98.30,0.25
+Candidate,3-Methylbenzoyl aromatic ring–Leu732,0.00,0.00,85.75
+FF,C23–Leu563,88.45,90.70,84.70
+FF,C1–Leu732,74.20,68.65,72.15
+Candidate,Contacts at both rings (3.8 Å),91.50,85.05,77.80
+Candidate,Contacts at both rings and an amide H-bond (3.8 Å),81.00,73.55,66.85
+Candidate,Contacts at both rings (4.0 Å),99.05,98.50,96.35
+Candidate,Contacts at both rings and an amide H-bond (4.0 Å),87.35,84.60,82.20
+Candidate,Contacts at both rings (4.2 Å),99.95,100.00,99.65
+Candidate,Contacts at both rings and an amide H-bond (4.2 Å),88.25,85.85,85.05

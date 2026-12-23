@@ -1,0 +1,4 @@
+source,n,train,test,combined,percentage,predicted_ge7,ge7_outside_domain
+DrugBank,2847,34,9,43,1.510361784334387,323,265
+ZINC15,80052,0,0,0,0.0,2529,2514
+merged,82882,34,9,43,0.05188098742790956,2851,2778

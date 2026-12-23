@@ -1,0 +1,9 @@
+ranking,top_k,evidenced_count,direct_count,mechanism_count,denominator,evidenced_percentage,starting_pool_n
+QSAR_same2692,10,9,5,4,10,90.0,2692
+QSAR_same2692,20,14,9,5,20,70.0,2692
+QSAR_same2692,50,37,25,12,50,74.0,2692
+QSAR_same2692,100,63,42,21,100,63.0,2692
+Final_consensus,10,10,5,5,10,100.0,2692
+Final_consensus,20,16,8,8,20,80.0,2692
+Final_consensus,50,35,24,11,50,70.0,2692
+Final_consensus,100,59,39,20,100,59.0,2692

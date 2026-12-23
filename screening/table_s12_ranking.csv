@@ -1,0 +1,5 @@
+sort,top_10,top_20,top_50,candidate_rank
+qsar100,10,16,40,73
+initial2692,10,18,38,65
+baseline100,10,16,36,27
+consensus100,10,16,35,27
